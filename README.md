@@ -257,12 +257,12 @@ Learned:
 - Calculating totals using loops
 
 # Day 28
-JavaScript Functions
+JavaScript Break and Continue
 
-Lerned:
-- Function declaration
-- Function parameters
-- Function arguments
-- Return statement
-- Variable scope
-- Arrow functions
+Learned:
+- `break` statement
+- `continue` statement
+- Stopping a loop using `break`
+- Skipping an iteration using `continue`
+
+
