@@ -255,3 +255,14 @@ Learned:
 - Even numbers using loops
 - Countdown using decrement (`i--`)
 - Calculating totals using loops
+
+# Day 28
+JavaScript Functions
+
+Lerned:
+- Function declaration
+- Function parameters
+- Function arguments
+- Return statement
+- Variable scope
+- Arrow functions
