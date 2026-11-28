@@ -256,7 +256,7 @@ Learned:
 - Countdown using decrement (`i--`)
 - Calculating totals using loops
 
-# Day 28
+## Day 28
 JavaScript Break and Continue
 
 Learned:
@@ -265,4 +265,12 @@ Learned:
 - Stopping a loop using `break`
 - Skipping an iteration using `continue`
 
+## Day 29
+JavaScript Nested Loops
 
+Learned:
+- Nested `for` loops
+- Outer loop and inner loop
+- How nested loops work
+- Creating patterns using nested loops
+- Using `break` inside nested loops
